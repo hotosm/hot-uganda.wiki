@@ -1,11 +1,11 @@
-**Humanitarian OpenStreetMap Team - Uganda Country Team**
+# Humanitarian OpenStreetMap Team - Uganda Country Team
 
 This wiki provides links to the different interactive maps, datasets and overpass queries produced by and through the HOT Uganda Country Team projects.
 
 
 ***
 
-# Table of Contents
+## Table of Contents
 
 ## 1. Interactive Maps
 
