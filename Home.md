@@ -7,15 +7,15 @@ This wiki provides links to the different interactive maps, datasets and overpas
 
 ## Table of Contents
 
-## 1. Interactive Maps
+### 1. Interactive Maps
 
 
 
-## 2. Overpass Queries
+### 2. Overpass Queries
 These queries can be used to download datasets from OpenStreetMap
 
-### Arua District
+#### Arua District
 
 
 
-### Adjumani District
+#### Adjumani District
