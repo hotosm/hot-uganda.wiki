@@ -59,3 +59,5 @@ These queries can be used to download datasets from OpenStreetMap
 
 - [Health Clinics/Centres geospatially relating to Schools](https://bit.ly/2DpHZHo)	Arua district overpass-turbo dynamic (query-based) map.
 - [All Inter-Agency Health Clinics/Hospitals in Arua/Yumbe](http://overpass-turbo.eu/s/BQ7):	Arua/Yumbe	overpass-turbo dynamic (query-based) map highlighting health centres I, II, III,IV and hospitals.
+- [Functioning/Non-Functioning WASH Points serving Schools (BLACK AND RED)](https://goo.gl/jg7JFW):	WASH points categorized as funcktioning and non functioning in Arua district.
+- [Non-Functioning WASH Points Relating to Arua Education Centres](http://bit.do/eAc5A):	Arua/Yumbe	overpass-turbo dynamic (query-based) map.
