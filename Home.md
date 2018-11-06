@@ -35,3 +35,16 @@ These queries can be used to download datasets from OpenStreetMap
 
 
 ## 2. Interactive Maps
+
+### UNHCR Data Portal Interactive maps
+- [Buffered Water Points](http://u.osmfr.org/m/200753/): Arua	200m-1Km buffer around water points
+- [Distance to water distribution points](http://u.osmfr.org/m/208502): Distances between village points and water points. Split between less than 1km distance and greater than 1km distance.
+- [Imvepi Shelter Heatmap](http://u.osmfr.org/m/209182/):	Heatmap of shelters in Imvepi camp.
+- [Rhino Camp Shelter Heatmap](http://u.osmfr.org/m/209238/):	Heatmap of shelters in Rhino Camp
+- [Distance to Education](http://umap.openstreetmap.fr/en/map/distance-to-education-arua_209285#9/3.0841/31.4330): Arua	Villages points and their distance to the nearest school (by type)
+- [Rhino Camp Refugee Settlement Sectors](http://u.osmfr.org/m/208814/): Live Overpass in uMap
+- [Imvepi Refugee Settlement Sectors](http://u.osmfr.org/m/209089/):	Live Overpass in uMap
+- [Arua WASH Data](http://u.osmfr.org/m/209137/): Live Overpass in uMap
+- [Refugee Areas](http://u.osmfr.org/m/209151/): Uganda	Live Overpass in uMap
+- [Imvepi Shelter Heatmap](http://u.osmfr.org/m/209182/):	Static Shelter Data as of 03.29.2018
+- [Rhino Camp Shelter Heatmap](http://u.osmfr.org/m/209238/):	Static Shelter Data as of 03.30.2018
