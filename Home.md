@@ -36,7 +36,7 @@ These queries can be used to download datasets from OpenStreetMap
 
 ## 2. Interactive Maps
 
-### UNHCR Data Portal Interactive maps
+### UNHCR Data Portal Interactive Maps
 - [Buffered Water Points](http://u.osmfr.org/m/200753/): Arua	200m-1Km buffer around water points
 - [Distance to water distribution points](http://u.osmfr.org/m/208502): Distances between village points and water points. Split between less than 1km distance and greater than 1km distance.
 - [Imvepi Shelter Heatmap](http://u.osmfr.org/m/209182/):	Heatmap of shelters in Imvepi camp.
@@ -53,4 +53,9 @@ These queries can be used to download datasets from OpenStreetMap
 - [Ggaba Parish Analysis](http://u.osmfr.org/m/207144/): Ggaba parish villages dataset
 
 ### Imagery Coordination
-- [Areas we have received imager](http://umap.openstreetmap.fr/en/map/uganda-crowdsourcing-non-camp-refugee-data-remote-_166116#8/1.409/33.044): Showing areas where we have obtained imagery to conduct remote mapping tasks.
+- [Areas we have received Imagery](http://umap.openstreetmap.fr/en/map/uganda-crowdsourcing-non-camp-refugee-data-remote-_166116#8/1.409/33.044): Showing areas where we have obtained imagery to conduct remote mapping tasks.
+
+### Non-specific Interactive Maps
+
+- [Health Clinics/Centres geospatially relating to Schools](https://bit.ly/2DpHZHo)	Arua district overpass-turbo dynamic (query-based) map.
+- [All Inter-Agency Health Clinics/Hospitals in Arua/Yumbe](http://overpass-turbo.eu/s/BQ7):	Arua/Yumbe	overpass-turbo dynamic (query-based) map highlighting health centres I, II, III,IV and hospitals.
