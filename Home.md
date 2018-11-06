@@ -48,3 +48,6 @@ These queries can be used to download datasets from OpenStreetMap
 - [Refugee Areas](http://u.osmfr.org/m/209151/): Uganda	Live Overpass in uMap
 - [Imvepi Shelter Heatmap](http://u.osmfr.org/m/209182/):	Static Shelter Data as of 03.29.2018
 - [Rhino Camp Shelter Heatmap](http://u.osmfr.org/m/209238/):	Static Shelter Data as of 03.30.2018
+
+### KCCA
+- [Ggaba Parish Analysis](http://u.osmfr.org/m/207144/): Ggaba parish villages dataset
