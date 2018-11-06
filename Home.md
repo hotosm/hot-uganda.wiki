@@ -8,10 +8,10 @@ This wiki provides links to the different interactive maps, datasets and overpas
 ## 1. Overpass Queries
 These queries can be used to download datasets from OpenStreetMap
 
-#### Arua District
+### Arua District
 
 
-#### Adjumani District
+### Adjumani District
 
 - [Adjumani Community Centres](http://overpass-turbo.eu/s/ziG): Query to show `amenity=community_centre` in Adjumani district
 - [Adjumani Health Clinics/Hospital](http://overpass-turbo.eu/s/ziL): Shows hospitals and health centres around Arua. With styling
@@ -51,3 +51,6 @@ These queries can be used to download datasets from OpenStreetMap
 
 ### KCCA
 - [Ggaba Parish Analysis](http://u.osmfr.org/m/207144/): Ggaba parish villages dataset
+
+### Imagery Coordination
+- [Areas we have received imager](http://umap.openstreetmap.fr/en/map/uganda-crowdsourcing-non-camp-refugee-data-remote-_166116#8/1.409/33.044): Showing areas where we have obtained imagery to conduct remote mapping tasks.
