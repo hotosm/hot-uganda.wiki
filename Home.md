@@ -13,10 +13,10 @@ These queries can be used to download datasets from OpenStreetMap
 
 #### Adjumani District
 
-- [Adjumani Community Centres](http://overpass-turbo.eu/s/ziG): ```Query to show amenity=community_centre in Yumbe district```
-- [Adjumani Health Clinics/Hospital](http://overpass-turbo.eu/s/ziL): ```Shows hospitals and health centres around Arua. With styling.```
-- [NGO offices](http://overpass-turbo.eu/s/ziM):	```NGO office locations```
-- [Schools](http://overpass-turbo.eu/s/ziP): ```Adjumani schools datasets```
+- [Adjumani Community Centres](http://overpass-turbo.eu/s/ziG): Query to show amenity=community_centre in Yumbe district
+- [Adjumani Health Clinics/Hospital](http://overpass-turbo.eu/s/ziL): Shows hospitals and health centres around Arua. With styling
+- [NGO offices](http://overpass-turbo.eu/s/ziM):	NGO office locations
+- [Schools](http://overpass-turbo.eu/s/ziP): Adjumani schools datasets
 - [Other important facilities](http://overpass-turbo.eu/s/ziR): Other important facilities in Adjumani district
 - [Water Points](https://overpass-turbo.eu/s/AX0): Water points in Adjumani district
 - [Sanitation Points](https://overpass-turbo.eu/s/A1U):	Sanitation points in Adjumani district
