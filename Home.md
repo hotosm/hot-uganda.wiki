@@ -15,7 +15,8 @@ These queries can be used to download datasets from OpenStreetMap
 - [NGO offices](http://overpass-turbo.eu/s/wdf): NGO offices
 - [Schools/Colleges in Uganda With Fixme](http://overpass-turbo.eu/s/wcU): This was an UBOS question on how they could find schools where they left `fixme` for the position of the school
 - [UBOS Edits - All Time](http://overpass-turbo.eu/s/wef): This query shows UBOS edits made by UBOS users in Uganda without a time frame	
-- [UBOS Edits - Newer](http://overpass-turbo.eu/s/weh): This query shows edits made (in uganda) by UBOS newer than a certain date.	
+- [UBOS Edits - Newer](http://overpass-turbo.eu/s/weh): This query shows edits made (in uganda) by UBOS newer than a certain date.
+- [Arua Boundary](http://overpass-turbo.eu/s/xm0): Administrative boundaries	
 
 
 ### Adjumani District
@@ -31,7 +32,6 @@ These queries can be used to download datasets from OpenStreetMap
 - [CBIs](http://overpass-turbo.eu/s/zj1): Cash Bases Interventions in Adjumani district
 - [Non-Functioning Water Points](http://overpass-turbo.eu/s/zj3): Non-Functioning Water Points in Yumbe and Adjumani
 - [Functioning Water Points](http://overpass-turbo.eu/s/zja): Yumbe	and Adjumani districts
-- [Adjumani Boundary](http://overpass-turbo.eu/s/xm0): Administrative boundaries
 - [Water and Distribution Points](https://overpass-turbo.eu/s/zki): Water points and distribution points	in Adjumani district.
 - [Distribution Points](https://overpass-turbo.eu/s/zkj): Querying distribution points in Yumbe and Adjumani
 - [High Priority Roads](http://overpass-turbo.eu/s/zkq): Inspect tertiary and above roads in Arua district
