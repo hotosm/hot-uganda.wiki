@@ -9,7 +9,7 @@ This wiki provides links to the different interactive maps, datasets and overpas
 These queries can be used to download datasets from OpenStreetMap
 
 ### Arua District
-
+- [Arua Community Centres](http://overpass-turbo.eu/s/wcB): Query to show `amenity=community_centre` in Arua district
 
 ### Adjumani District
 
