@@ -10,6 +10,13 @@ These queries can be used to download datasets from OpenStreetMap
 
 ### Arua District
 - [Arua Community Centres](http://overpass-turbo.eu/s/wcB): Query to show `amenity=community_centre` in Arua district
+- [Arua Health Clinics/Hospital](http://overpass-turbo.eu/s/wcZ): Shows hospitals and health centres around Arua. With styling.	
+- [World Refugee Features](http://overpass-turbo.eu/s/wcD): Highlights nodes, ways, relations with refugee tag	
+- [NGO offices](http://overpass-turbo.eu/s/wdf): NGO offices
+- [Schools/Colleges in Uganda With Fixme](http://overpass-turbo.eu/s/wcU): This was an UBOS question on how they could find schools where they left `fixmes` for the position of the school
+- [UBOS Edits - All Time](http://overpass-turbo.eu/s/wef): This query shows UBOS edits made by UBOS users in Uganda without a time frame	
+- [UBOS Edits - Newer](http://overpass-turbo.eu/s/weh): This query shows edits made (in uganda) by UBOS newer than a certain date.	
+
 
 ### Adjumani District
 
